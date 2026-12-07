@@ -1,10 +1,10 @@
-# 元子矩阵 · matrevi
+# 元耀引力 · matrevi
 
-元子矩阵为企业定制 AI 工作流与业务软件。我们从一项具体操作入手，用真实样本验证效果，再把数据输入、模型处理、人工复核和结果回写接入现有系统。
+元耀引力为企业定制 AI 工作流与业务软件。我们从一项具体操作入手，用真实样本验证效果，再把数据输入、模型处理、人工复核和结果回写接入现有系统。
 
 [访问官网](https://matrevi.com/) · [查看业务宣传册（PDF）](https://matrevi.com/brochure.html) · [联系团队](https://matrevi.com/contact.html)
 
-[![元子矩阵官网首页，展示企业 AI 工作流定制与实施服务](.github/homepage.jpg)](https://matrevi.com/)
+[![元耀引力官网首页，展示企业 AI 工作流定制与实施服务](.github/homepage.jpg)](https://matrevi.com/)
 
 ## 三个项目，三种工作流
 
