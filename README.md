@@ -1,8 +1,8 @@
-# 元耀引力 · matrevi
+# 元耀引力 · Matrevi
 
 元耀引力为企业定制 AI 工作流与业务软件。我们从一项具体操作入手，用真实样本验证效果，再把数据输入、模型处理、人工复核和结果回写接入现有系统。
 
-[访问官网](https://matrevi.com/) · [查看业务宣传册（PDF）](https://matrevi.com/brochure.html) · [联系团队](https://matrevi.com/contact.html)
+[访问官网](https://matrevi.com/) · [网页设计规范](DESIGN.md) · [查看业务宣传册（PDF）](https://matrevi.com/brochure.html) · [联系团队](https://matrevi.com/contact.html)
 
 [![元耀引力官网首页，展示企业 AI 工作流定制与实施服务](.github/homepage.jpg)](https://matrevi.com/)
 
@@ -35,10 +35,13 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | 修改内容 | 对应文件 |
 | --- | --- |
 | 首页与各章内容 | [首页](index.html)（含验收与报价）、[业务](services.html)、[案例](cases.html)、[交付](delivery.html)、[团队](team.html)、[联系](contact.html) |
-| 品牌配色和移动端排版 | [site.css](site.css) |
-| 首屏矩阵插画、方向键翻页与旧链接跳转 | [matrix.js](matrix.js)、[navigation.js](navigation.js) |
-| 品牌标识、产品截图和团队照片 | [assets/](assets/) |
+| 设计规范、颜色与公共组件 | [DESIGN.md](DESIGN.md)、[brand.css](brand.css) |
+| 页面布局和移动端排版 | [site.css](site.css)、[brochure.css](brochure.css) |
+| 当前章节、手机菜单、方向键翻页与旧链接跳转 | [home.js](home.js)、[navigation.js](navigation.js) |
+| 品牌标识、首屏插图、产品截图和团队照片 | [assets/](assets/) |
 
 GitHub Pages 从 `main` 分支根目录发布，正式域名由 [CNAME](CNAME) 指定。宣传册 PDF 和 LaTeX 源码在[宣传册仓库](https://github.com/matrevi/matrevi-brochure)维护。
 
 宣传册阅读页通过本地 PDF.js 连续展示 [PDF 文件](assets/brochure.pdf)。这个文件由宣传册仓库的发布工作流维护。将新版 `main.pdf` 推送到宣传册仓库的 `main` 分支后，工作流会自动同步并校验线上文件。
+
+[单页介绍](assets/matrevi-one-page.pdf)单独发布。更新时从宣传册仓库复制同名 PDF 到本仓库的 `assets/`，在页脚“资料”中核对下载内容。
