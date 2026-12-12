@@ -38,7 +38,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | 设计规范、颜色与公共组件 | [DESIGN.md](DESIGN.md)、[brand.css](brand.css) |
 | 页面布局和移动端排版 | [site.css](site.css)、[brochure.css](brochure.css) |
 | 当前章节、手机菜单、方向键翻页与旧链接跳转 | [home.js](home.js)、[navigation.js](navigation.js) |
-| 品牌标识、首屏插图、产品截图和团队照片 | [assets/](assets/) |
+| 首屏光轨、暂停与播放、减少动态效果 | [orbit.js](orbit.js)、[设计规范第 5 节](DESIGN.md) |
+| 品牌标识、静帧、产品截图和团队照片 | [assets/](assets/) |
 
 GitHub Pages 从 `main` 分支根目录发布，正式域名由 [CNAME](CNAME) 指定。宣传册 PDF 和 LaTeX 源码在[宣传册仓库](https://github.com/matrevi/matrevi-brochure)维护。
 

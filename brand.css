@@ -1,15 +1,15 @@
 /* Shared by the website and the PDF reader. See DESIGN.md. */
 :root {
-  color-scheme: light;
-  --ink: #101318;
+  color-scheme: dark;
+  --base: #101012;
   --graphite: #13161b;
-  --paper: #f7f7f9;
-  --white: #fff;
-  --text: #434b57;
-  --muted: #59626f;
-  --line: #d9dce1;
+  --panel: #19191c;
+  --ink: #f7f7f8;
+  --text: #c8c8ce;
+  --muted: #a0a1ab;
+  --line: #333338;
   --accent: #ff5000;
-  --accent-ink: #b73500;
+  --accent-ink: #ff8045;
   --sans: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   --mono: "SFMono-Regular", Menlo, Consolas, monospace;
   --radius: 6px;
@@ -17,10 +17,10 @@
   --wide: 1280px;
   --gap: clamp(24px, 3vw, 48px);
 }
-body { margin: 0; color: var(--ink); background: var(--white); font: 1rem/1.75 var(--sans); }
+body { margin: 0; color: var(--ink); background: var(--base); font: 1rem/1.75 var(--sans); }
 a { color: inherit; text-underline-offset: .25em; }
 :focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 4px; }
-::selection { background: #ffd4be; color: var(--ink); }
+::selection { background: #ffb998; color: var(--base); }
 
 /* The supplied artwork has a 10% horizontal margin and a 25% vertical margin. */
 .lockup {
@@ -51,11 +51,11 @@ a { color: inherit; text-underline-offset: .25em; }
   border-radius: var(--radius);
   transition: background-color .18s, color .18s, border-color .18s;
 }
-.button.dark { background: var(--ink); color: var(--white); padding: 0 20px; min-height: 44px; font-size: .9375rem; }
-.button.primary, .button.dark:hover { background: var(--accent); color: var(--ink); }
+.button.dark { background: #26272b; border-color: #55565d; padding: 0 20px; min-height: 44px; font-size: .9375rem; }
+.button.primary, .button.dark:hover { background: var(--accent); color: var(--base); border-color: var(--accent); }
 .button.primary:hover { background: #ff7130; }
-.button.secondary { border-color: #939aa4; }
-.button.secondary:hover { background: var(--white); border-color: var(--ink); }
+.button.secondary { border-color: #79797e; background: #161619aa; }
+.button.secondary:hover { background: #242427; border-color: var(--ink); }
 @media (max-width: 900px) {
   :root { --head: 68px; }
   .lockup { width: 136px; }

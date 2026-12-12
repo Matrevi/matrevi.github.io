@@ -8,13 +8,14 @@
       name="description"
       content="元耀引力将 AI 模型、业务规则与企业现有系统连接起来。从样本验证到上线交付，了解我们的服务、项目案例与合作方式。"
     />
-    <meta name="theme-color" content="#f7f7f9" />
+    <meta name="theme-color" content="#13161b" />
     <link rel="canonical" href="https://matrevi.com/" />
     <link rel="icon" href="assets/matrevi-logo-icon.png" />
-    <link rel="stylesheet" href="brand.css" />
-    <link rel="stylesheet" href="site.css" />
+    <link rel="stylesheet" href="brand.css?v=orbit" />
+    <link rel="stylesheet" href="site.css?v=orbit" />
     <script defer src="navigation.js"></script>
     <script defer src="home.js"></script>
+    <script defer src="orbit.js"></script>
   </head>
   <body id="top" class="home">
     <a class="skip" href="#what">跳至业务介绍</a>
@@ -22,7 +23,7 @@
       <nav class="wrap bar" aria-label="主导航">
         <a class="brand lockup" href="#top" aria-label="元耀引力首页">
           <img
-            src="assets/matrevi-logo-bilingual-horizontal-light.png"
+            src="assets/matrevi-logo-bilingual-horizontal-dark.png"
             alt="Matrevi 元耀引力"
             width="2048"
             height="684"
@@ -52,6 +53,7 @@
     </header>
     <main>
       <section class="cover" aria-labelledby="headline">
+        <canvas id="flow-art" aria-hidden="true"></canvas>
         <div class="wrap cover-in">
           <div class="hero-copy">
             <p class="eyebrow" lang="en">Enterprise AI Workflows</p>
@@ -76,14 +78,20 @@
               </a>
             </div>
           </div>
-          <img
-            class="sculpture"
-            src="assets/matrevi-logo-sculpture.webp"
-            width="1536"
-            height="1024"
-            fetchpriority="high"
-            alt=""
-          />
+          <div class="cover-tools">
+            <a class="explore" href="#what">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2v19m-7-7 7 7 7-7" />
+              </svg>
+              向下了解业务
+            </a>
+            <button class="motion-toggle" type="button" hidden aria-label="暂停首屏动效">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path class="pause" d="M8 5v14m8-14v14" stroke-width="3" />
+                <path class="play" d="M6 4l13 8-13 8Z" fill="currentColor" stroke="none" />
+              </svg>
+            </button>
+          </div>
         </div>
       </section>
 
